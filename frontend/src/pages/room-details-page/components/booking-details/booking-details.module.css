@@ -1,0 +1,48 @@
+.bookingInfo {
+  background-color: #e8f5e9;
+  border: 1px solid #4caf50;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 15px 0;
+}
+
+.bookingInfo h4 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+.btnCancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transition-base);
+  background-color: var(--color-warning);
+  color: #212529;
+}
+
+.btnCancel:hover {
+  opacity: 0.8;
+}
+
+.btnEdit {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transition-base);
+  background-color: var(--primary-light);
+  color: white;
+}
+
+.btnEdit:hover {
+  filter: brightness(1.2);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}

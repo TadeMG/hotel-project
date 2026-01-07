@@ -1,0 +1,61 @@
+.container {
+  max-width: 400px;
+  margin: 32px auto;
+  padding: 40px;
+  background-color: var(--bg-card);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.container h2 {
+  margin-bottom: 32px;
+  font-size: 29px;
+  color: var(--primary-color);
+}
+
+.error {
+  color: var(--color-danger);
+  background-color: #fee2e2;
+  padding: 12px;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: 24px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 15px;
+  transition: var(--transition-base);
+}
+
+.link:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

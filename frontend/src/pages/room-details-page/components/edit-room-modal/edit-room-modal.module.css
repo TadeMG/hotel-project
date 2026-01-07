@@ -1,0 +1,64 @@
+.formContainer {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #eee;
+  border-radius: 8px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  background-color: var(--input-bg);
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  background-color: var(--input-bg);
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.btnBook {
+  width: 100%;
+  margin-top: 20px;
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border: none;
+  padding: 10px 30px;
+  border-radius: var(--border-radius);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btnSecondary {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.btnSecondary:hover {
+  background-color: #cbd5e1;
+}

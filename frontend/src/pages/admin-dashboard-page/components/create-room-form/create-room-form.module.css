@@ -1,0 +1,39 @@
+.formContainer {
+  background-color: var(--bg-card);
+  padding: 16px;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-sm);
+  margin-top: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.formContainer h3 {
+  font-size: 18px;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--bg-secondary);
+  padding-bottom: 8px;
+}
+
+.formGrid {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.textarea {
+  flex: 2;
+  resize: vertical;
+  min-height: 46px;
+}
+
+.input {
+  flex: 1;
+}

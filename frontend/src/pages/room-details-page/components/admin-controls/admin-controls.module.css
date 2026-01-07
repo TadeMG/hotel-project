@@ -1,0 +1,71 @@
+.adminControls {
+  background-color: var(--bg-card);
+  border: 1px solid var(--accent-color);
+  border-radius: var(--border-radius-lg);
+  padding: 24px;
+  margin-top: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.adminControls h4 {
+  margin-top: 0;
+  color: var(--accent-color);
+  font-size: 20px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.adminButtons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btnEdit,
+.btnDelete,
+.btnCancel {
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+  font-size: 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnEdit {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btnEdit:hover {
+  background-color: var(--primary-light);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.btnDelete {
+  background-color: var(--color-danger);
+  color: white;
+}
+
+.btnDelete:hover {
+  filter: brightness(0.9);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.btnCancel {
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+}
+
+.btnCancel:hover {
+  background-color: #cbd5e1;
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}

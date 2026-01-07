@@ -1,0 +1,71 @@
+.formContainer {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #eee;
+  border-radius: 8px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  background-color: var(--input-bg);
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  background-color: var(--input-bg);
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.btnPrimary {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--accent-color);
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transition-base);
+  margin-top: 10px;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btnSecondary {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+  margin-top: 0.75rem;
+  font-size: 1rem;
+}
+
+.btnSecondary:hover {
+  background-color: #cbd5e1;
+}

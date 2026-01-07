@@ -1,0 +1,50 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding-bottom: 32px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modalFooter {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.modalBtn {
+  width: auto;
+}
+
+.noBookings {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 18px;
+  padding: 48px 0;
+}
