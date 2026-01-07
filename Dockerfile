@@ -11,6 +11,6 @@ RUN npm run build
 WORKDIR /usr/src/app/backend
 RUN npm i
 
-EXPOSE 3000
+EXPOSE 3001
 
 CMD ["npm", "run", "dev"]
